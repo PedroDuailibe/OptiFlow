@@ -1,0 +1,15 @@
+# For f(x) = x^2, Euler multiplies x by 1 - 2h each step.
+[objective]
+name = "quadratic"
+center = [0.0]
+hessian = [[2.0]]
+
+[grid]
+parametrizations = ["identity"]
+methods = ["gd", "euler", "rk4"]
+initial_points = [[1.0]]
+step_sizes = [0.25, 0.75, 1.0, 1.25]
+
+[solver]
+max_steps = 100
+divergence_limit = 1e6

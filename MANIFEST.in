@@ -1,0 +1,4 @@
+include uv.lock
+recursive-include docs *.md *.png
+recursive-include examples *.py *.toml
+recursive-include tests *.py

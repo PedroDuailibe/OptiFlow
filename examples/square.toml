@@ -1,0 +1,17 @@
+# Minimize (x - 1)^2 / 2 for x >= 0 via x = y^2.
+constraint = "nonnegative"
+
+[objective]
+name = "quadratic"
+center = [1.0]
+
+[grid]
+parametrizations = ["square"]
+methods = ["gd", "rk4"]
+initial_points = [[2.0]]
+# 0.1, 1/6, 1/6 + 1e-10, 1/6 + 1e-6 in double precision
+step_sizes = [0.1, 0.16666666666666666, 0.16666666676666667, 0.16666766666666666]
+
+[solver]
+max_steps = 100
+tol = 1e-8
